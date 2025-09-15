@@ -1,0 +1,3 @@
+const config = {
+  apiKey: "YOUR_OPENWEATHER_API_KEY_HERE"
+};
