@@ -18,8 +18,21 @@ A simple weather application that fetches weather data from OpenWeatherMap API.
 3. Replace `YOUR_OPENWEATHER_API_KEY_HERE` with your actual API key
 4. Open `Weather-App/index.html` in your browser
 
+### 2. TODO App ✅
+A simple task management application with local storage.
+
+**Features:**
+- Add new tasks
+- Mark tasks as complete/incomplete
+- Delete tasks
+- Data persists in browser storage
+
+**Setup:**
+1. Open `TODO-APP/index.html` in your browser
+2. Start adding and managing your tasks!
+
 ## Upcoming Projects
-- Project 2: Coming soon...
+- Project 3: Coming soon...
 - Project 3: Coming soon...
 - ... (27 more projects)
 
