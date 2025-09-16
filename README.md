@@ -31,8 +31,21 @@ A simple task management application with local storage.
 1. Open `TODO-APP/index.html` in your browser
 2. Start adding and managing your tasks!
 
+### 3. Quiz App ✅
+An interactive quiz application with multiple choice questions.
+
+**Features:**
+- Multiple choice questions
+- Score tracking
+- Interactive UI
+- Question navigation
+
+**Setup:**
+1. Open `Quiz-App/index.html` in your browser
+2. Start taking the quiz!
+
 ## Upcoming Projects
-- Project 3: Coming soon...
+- Project 4: Coming soon...
 - Project 3: Coming soon...
 - ... (27 more projects)
 
