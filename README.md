@@ -44,8 +44,32 @@ An interactive quiz application with multiple choice questions.
 1. Open `Quiz-App/index.html` in your browser
 2. Start taking the quiz!
 
+### 4. Notes App ✅
+A simple note-taking application with local storage.
+
+**Features:**
+- Create, edit, and delete notes
+- Data persists in browser storage
+- Clean and intuitive interface
+
+**Setup:**
+1. Open `Notes-App/index.html` in your browser
+2. Start creating your notes!
+
+### 5. Password Generator ✅
+A secure password generator with customizable options.
+
+**Features:**
+- Generate strong passwords
+- Customizable length and character sets
+- Copy to clipboard functionality
+
+**Setup:**
+1. Open `Password-Generator/index.html` in your browser
+2. Generate secure passwords!
+
 ## Upcoming Projects
-- Project 4: Coming soon...
+- Project 6: Coming soon...
 - Project 3: Coming soon...
 - ... (27 more projects)
 
